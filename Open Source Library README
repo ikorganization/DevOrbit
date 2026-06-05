@@ -1,0 +1,14 @@
+
+---
+
+# 6. Open Source Library README
+
+```md
+# Awesome Library
+
+A lightweight library for developers.
+
+## Installation
+
+```bash
+npm install awesome-library
