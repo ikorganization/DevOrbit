@@ -1,0 +1,18 @@
+
+---
+
+# 5. Machine Learning README
+
+```md
+# Machine Learning Project
+
+Machine learning model for prediction and analysis.
+
+## Dataset
+
+Dataset source information.
+
+## Training
+
+```bash
+python train.py
